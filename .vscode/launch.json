@@ -1,0 +1,36 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+        "type": "java",
+        "name": "Solution",
+        "request": "launch",
+        "mainClass": "Solution",
+        "projectName": "cp_3d958a6"
+    },
+    {
+        "type": "java",
+        "name": "Run 3n + 1",
+        "request": "launch",
+        "mainClass": "problems.three_n_plus_1.Solution"
+    },
+    {
+        "type": "java",
+        "name": "Run Minesweeper",
+        "request": "launch",
+        "mainClass": "problems.minesweeper.Solution"
+    },
+    {
+        "type": "java",
+        "name": "Run Trip",
+        "request": "launch",
+        "mainClass": "problems.trip.Solution"
+    },
+    {
+        "type": "java",
+        "name": "Run Jolly Jumper",
+        "request": "launch",
+        "mainClass": "problems.jolly_jumper.Solution"
+    }
+]
+}
